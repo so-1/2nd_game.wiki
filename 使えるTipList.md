@@ -3,3 +3,4 @@
 * [uGUIのボタンを長押ししてプレイヤーを操作したい](https://qiita.com/neoaco/items/10e95e4cd186e8ef91d5)
 * [便利なオブジェクト移動操作のまとめ](http://ftvoid.com/blog/post/665)
 * [オブジェクトが画面外に出たら削除したい](https://qiita.com/niusounds/items/6c493dfea8049cdf2a47)
+* [プレイヤーから弾を撃つ](https://unity3d.com/jp/learn/tutorials/projects/2d-shooting-game/shooting-shots-from-the-player)
