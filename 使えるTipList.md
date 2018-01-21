@@ -8,3 +8,5 @@
 　トリガーのつけ方について参考になる。
 * [オブジェクトの移動、回転、拡大縮小　その１](https://marunouchi-tech.i-studio.co.jp/2241/)  
 　加速のつけ方とか、等速での移動について参考にした
+* [Time.deltaTimeとは何か](http://hirkblog.relva.org/?p=40)  
+　フレーム数に関わらず、物体を移動させるときに使う
