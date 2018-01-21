@@ -5,6 +5,6 @@
 * [オブジェクトが画面外に出たら削除したい](https://qiita.com/niusounds/items/6c493dfea8049cdf2a47)
 * [プレイヤーから弾を撃つ](https://unity3d.com/jp/learn/tutorials/projects/2d-shooting-game/shooting-shots-from-the-player)
 * [当たり判定とアニメーションイベントとレイヤー](https://unity3d.com/jp/learn/tutorials/projects/2d-shooting-game/colliders-animations-and-layers?playlist=46524)  
-トリガーのつけ方について参考になる。
+　トリガーのつけ方について参考になる。
 * [オブジェクトの移動、回転、拡大縮小　その１](https://marunouchi-tech.i-studio.co.jp/2241/)  
-加速のつけ方とか、等速での移動について参考にした
+　加速のつけ方とか、等速での移動について参考にした
