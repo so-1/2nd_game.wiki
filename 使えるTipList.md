@@ -10,3 +10,5 @@
 　加速のつけ方とか、等速での移動について参考にした
 * [Time.deltaTimeとは何か](http://hirkblog.relva.org/?p=40)  
 　フレーム数に関わらず、物体を移動させるときに使う
+* [3分でわかる！Unityのアニメーション（Animation）を再生する方法](http://freesworder.net/unity-animation-play/)  
+　アニメーションに関してかなりわかりやすい解説になっている
