@@ -12,3 +12,5 @@
 　フレーム数に関わらず、物体を移動させるときに使う
 * [3分でわかる！Unityのアニメーション（Animation）を再生する方法](http://freesworder.net/unity-animation-play/)  
 　アニメーションに関してかなりわかりやすい解説になっている
+* [UnityのCameraが使う３つの座標系](http://tsubakit1.hateblo.jp/entry/2014/07/22/010739)　　
+　カメラの座標の取り方がまとまっている。
