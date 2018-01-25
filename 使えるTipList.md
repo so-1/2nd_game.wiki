@@ -16,3 +16,5 @@
 　カメラの座標の取り方がまとまっている。
 * [オブジェクトを表示、非表示にする](https://marunouchi-tech.i-studio.co.jp/2290/)  
 　キャラクターを消すときなどに使えるかも
+* [Unityの2Dゲームで「当たり判定」の基本を30分で理解するコツ！(前編)](http://0310unity.hateblo.jp/entry/collision_detection_1)  
+　スクリプトはjavaだが非常にわかりやすい。
