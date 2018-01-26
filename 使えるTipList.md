@@ -24,3 +24,5 @@
 　これは落とし穴。非オブジェクトは参照できないから気を付ける。
 * [スクリプトの処理の実行タイミングを操作する](https://qiita.com/toRisouP/items/e402b15b36a8f9097ee9)  
 　ちょっと時間おいてから実行とかする時に役立つ。
+* [障害物とリスタート](https://unity3d.com/jp/learn/tutorials/projects/hajiuni/adding-obstacles-and-restart)  
+　同じステージをリトライするときとかに使える。
