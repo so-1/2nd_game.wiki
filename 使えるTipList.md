@@ -28,3 +28,6 @@
 　同じステージをリトライするときとかに使える。
 * [アプリをビルドしてandroid実機上でテストする](https://unity3d.sakura.ne.jp/unity/android-build.html)  
 　基本的にバンドルとアプリネーム、カンパニーネームを合わせないとエラーに
+* [Android アプリを公開する為の設定](https://unity3d.sakura.ne.jp/unity/unity-android-release.html#1)  
+　これは非常にわかりやすい。
+　
