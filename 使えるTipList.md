@@ -26,3 +26,5 @@
 　ちょっと時間おいてから実行とかする時に役立つ。
 * [障害物とリスタート](https://unity3d.com/jp/learn/tutorials/projects/hajiuni/adding-obstacles-and-restart)  
 　同じステージをリトライするときとかに使える。
+* [アプリをビルドしてandroid実機上でテストする](https://unity3d.sakura.ne.jp/unity/android-build.html)  
+　基本的にバンドルとアプリネーム、カンパニーネームを合わせないとエラーに
