@@ -18,3 +18,5 @@
 　キャラクターを消すときなどに使えるかも
 * [Unityの2Dゲームで「当たり判定」の基本を30分で理解するコツ！(前編)](http://0310unity.hateblo.jp/entry/collision_detection_1)  
 　スクリプトはjavaだが非常にわかりやすい。
+* [3分でできる！Unityでシーン（Scene）を移動・遷移・切り替える方法](http://freesworder.net/unity-scene-change/)  
+　シーンの遷移はビルドセッティングを忘れずに
