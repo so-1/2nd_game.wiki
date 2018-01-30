@@ -30,4 +30,5 @@
 　基本的にバンドルとアプリネーム、カンパニーネームを合わせないとエラーに
 * [Android アプリを公開する為の設定](https://unity3d.sakura.ne.jp/unity/unity-android-release.html#1)  
 　これは非常にわかりやすい。
-　
+* [AdMob 広告をAndroidに実装する](https://unity3d.sakura.ne.jp/unity/android-admob.html)  
+　UnityにAdmobを紐づけるやり方。記事も比較的新しく、内容も分かりやすい。
