@@ -32,3 +32,5 @@
 　これは非常にわかりやすい。
 * [AdMob 広告をAndroidに実装する](https://unity3d.sakura.ne.jp/unity/android-admob.html)  
 　UnityにAdmobを紐づけるやり方。記事も比較的新しく、内容も分かりやすい。
+[UnityでAndroidアプリにAdMobのバナー広告を表示する](https://niketcha.com/application/unity/admob-banner)  
+　内容も新しく、このサイト自体が参考になる。
