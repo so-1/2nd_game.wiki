@@ -34,5 +34,5 @@
 　UnityにAdmobを紐づけるやり方。記事も比較的新しく、内容も分かりやすい。
 [UnityでAndroidアプリにAdMobのバナー広告を表示する](https://niketcha.com/application/unity/admob-banner)  
 　内容も新しく、このサイト自体が参考になる。
-* [丸型ゲージを使ってメーターを作る！円形のパワーゲージに使えるかも！
-Unity プログラミング](http://www.clrmemory.com/unity/circle-gauge-meter-p1/)  
+* [丸型ゲージを使ってメーターを作る！円形のパワーゲージに使えるかも！](http://www.clrmemory.com/unity/circle-gauge-meter-p1/)  
+　HPのUIの作成の時に役に立つ
