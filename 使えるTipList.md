@@ -37,4 +37,6 @@
 * [丸型ゲージを使ってメーターを作る！円形のパワーゲージに使えるかも！](http://www.clrmemory.com/unity/circle-gauge-meter-p1/)  
 　HPのUIの作成の時に役に立つ  
 * [Anima2Dでキャラクターアニメーションを作ろう！編](http://techblog.sega.jp/entry/2018/03/26/100000)  
-　Anima2Dを使えば、2D画像をUnity内でボーンをつけてアニメーションできるのだそう
+　Anima2Dを使えば、2D画像をUnity内でボーンをつけてアニメーションできるのだそう  
+* [C#でtransform.positionの値を変更する](https://qiita.com/motokitsu/items/69dcb4cada1cfcfb8b4e)  
+　C#ではtransform.positionを一度Vectorに変換して、それを変更して再度格納する必要があるそう。
